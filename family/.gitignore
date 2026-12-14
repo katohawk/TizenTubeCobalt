@@ -1,0 +1,5 @@
+build/
+dist/
+tools/
+assets/abc/covers/
+.DS_Store
